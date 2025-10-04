@@ -1,0 +1,6 @@
+[
+    { "name": "SBI", "fdRate": 6.5, "savingsRate": 3.5 },
+    { "name": "HDFC", "fdRate": 7.0, "savingsRate": 3.75 },
+    { "name": "ICICI", "fdRate": 6.9, "savingsRate": 3.6 },
+    { "name": "Axis Bank", "fdRate": 7.1, "savingsRate": 3.5 }
+]
